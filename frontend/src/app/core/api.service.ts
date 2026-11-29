@@ -2,8 +2,7 @@ import { Injectable, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Course, Enrollment } from './models';
 
-const API = 'http://localhost:3000/api';
-
+const API = 'https://learnhub-xh5g.onrender.com/api';
 @Injectable({ providedIn: 'root' })
 export class ApiService {
   private http = inject(HttpClient);
