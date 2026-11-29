@@ -1,0 +1,14 @@
+[
+  { "id": 1, "title": "HTML5 and CSS3 Essentials", "category": "web", "level": "Beginner", "hours": 12, "price": 0,
+    "instructor": "Asha Rao", "description": "Build responsive pages with semantic HTML5 and modern CSS." },
+  { "id": 2, "title": "Bootstrap 5 in Practice", "category": "web", "level": "Beginner", "hours": 8, "price": 29,
+    "instructor": "Ravi Kumar", "description": "Grid, components and utilities for fast, good-looking layouts." },
+  { "id": 3, "title": "Angular Routing Masterclass", "category": "web", "level": "Intermediate", "hours": 10, "price": 49,
+    "instructor": "Meera Iyer", "description": "Routes, parameters, query strings and lazy loading step by step." },
+  { "id": 4, "title": "Express and REST APIs", "category": "web", "level": "Intermediate", "hours": 14, "price": 59,
+    "instructor": "Kiran Patel", "description": "Create JSON APIs with Express and test them with Postman." },
+  { "id": 5, "title": "Data Analysis with Excel", "category": "data", "level": "Beginner", "hours": 9, "price": 19,
+    "instructor": "Nisha Verma", "description": "Clean, summarise and chart data with practical examples." },
+  { "id": 6, "title": "UI Design Basics", "category": "design", "level": "Beginner", "hours": 6, "price": 0,
+    "instructor": "Dev Sharma", "description": "Colour, typography and layout principles for clean interfaces." }
+]
